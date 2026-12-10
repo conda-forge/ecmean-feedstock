@@ -1,5 +1,5 @@
 {% set name = "ecmean" %}
-{% set version = "0.3.0" %}
+{% set version = "0.3.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/e/ecmean/ecmean-{{ version }}.tar.gz
-  sha256: e20568e37a53e15531837caacf094a8eff4902c93f536c84e56b3cbc42f9dc01
+  sha256: 99f6d8f825eb01bf732fa2caed79c9479c02bee6b9cf1dcf9dec903a3e91295e
 
 build:
   entry_points:
